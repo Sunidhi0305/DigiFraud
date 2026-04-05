@@ -1,0 +1,16 @@
+fastapi==0.115.12
+uvicorn
+pandas
+numpy
+scikit-learn
+lightgbm
+shap
+transformers
+torch
+joblib
+matplotlib
+networkx
+python-multipart
+pydantic
+python-louvain
+plotly

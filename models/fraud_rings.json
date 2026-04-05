@@ -1,0 +1,62 @@
+[
+  {
+    "ring_id": "R-000",
+    "status": "NEW",
+    "matched_ring": null,
+    "similarity": 0,
+    "dna": {
+      "n_nodes": 6426,
+      "n_edges": 9005,
+      "density": 0.0004,
+      "avg_degree": 2.8027,
+      "max_degree": 648,
+      "clustering": 0.0,
+      "fraud_ratio": 0.0213,
+      "node_types": {
+        "transaction": 4999,
+        "account": 1325,
+        "address": 60,
+        "email": 42
+      },
+      "fraud_count": 137
+    },
+    "nodes": [
+      "TX_2989267",
+      "TX_2989730",
+      "TX_2988638",
+      "ACC_5789",
+      "TX_2990770",
+      "TX_2987971",
+      "TX_2989796",
+      "TX_2988256",
+      "ACC_8009",
+      "TX_2987110",
+      "TX_2990418",
+      "TX_2987418",
+      "TX_2989501",
+      "TX_2988095",
+      "ACC_2114",
+      "TX_2989541",
+      "TX_2988754",
+      "TX_2990390",
+      "TX_2991414",
+      "TX_2988988"
+    ],
+    "fraud_nodes": [
+      "TX_2991308",
+      "ACC_1129",
+      "ACC_17524",
+      "TX_2989116",
+      "TX_2990706",
+      "TX_2989007",
+      "ACC_3983",
+      "ACC_3702",
+      "TX_2989357",
+      "TX_2990876"
+    ],
+    "coordinator": "EMAIL_gmail.com",
+    "size": 6426,
+    "fraud_count": 137,
+    "density": 0.0004
+  }
+]

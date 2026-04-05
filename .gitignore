@@ -1,0 +1,18 @@
+# Dependencies
+node_modules/
+__pycache__/
+*.pyc
+
+# Large data files
+data/
+
+# Trained models (regenerate with training scripts)
+models/*.pkl
+models/*.pt
+models/bert_fraud_model/model.safetensors
+models/fraud_graph.pkl
+models/gnn_meta.pkl
+models/feature_columns.pkl
+
+# Logs
+*.log
